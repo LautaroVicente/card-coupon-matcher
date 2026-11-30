@@ -1,0 +1,6 @@
+LIQUIDACION COMERCIO DEMO
+Periodo: 08/2026
+Venta ctdo  05/08/26   101   4421   12.500,00
+Venta ctdo  05/08/26   101   4422    8.350,50
+Venta ctdo  06/08/26   102   4490   24.100,00
+TOTAL PRESENTADO                     44.950,50
